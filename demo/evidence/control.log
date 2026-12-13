@@ -1,0 +1,352 @@
+RDoc base, renderer patch none, expected exit 0
+69b699e0f0c1f57ae4f862af590232b5a42510911222f32acb4a229edf11269e  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"91fe30d214f8fa99b84315ba4042f9c1c8515f3673611a6fc915d8e3e91c5ea8","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"91fe30d214f8fa99b84315ba4042f9c1c8515f3673611a6fc915d8e3e91c5ea8"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 1344
+
+# Running:
+
+MarkupTest#test_rdoc = 0.16 s = .
+
+Finished in 0.168742s, 5.9262 runs/s, 11.8524 assertions/s.
+
+1 runs, 2 assertions, 0 failures, 0 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 51 RDoc files under /tmp/commitkin-gem-20261213-1-s8gz8y/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-s8gz8y/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=fa9308c888e81600ee704c7cf7c06023fba7c06b979cb5f7638a3fa6c58d0fed
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+Exit 0
+RDoc candidate, renderer patch none, expected exit 1
+69b699e0f0c1f57ae4f862af590232b5a42510911222f32acb4a229edf11269e  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 47307
+
+# Running:
+
+MarkupTest#test_rdoc = 0.12 s = E
+
+Finished in 0.124251s, 8.0482 runs/s, 0.0000 assertions/s.
+
+  1) Error:
+MarkupTest#test_rdoc:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46:in 'initialize'
+    lib/github/markup/rdoc.rb:14:in 'Class#new'
+    lib/github/markup/rdoc.rb:14:in 'GitHub::Markup::RDoc#render'
+    lib/github/markup.rb:44:in 'GitHub::Markup#render'
+    test/markup_test.rb:42:in 'MarkupTest::MarkupFilter#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:174:in 'block in HTMLPipeline#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:251:in 'HTMLPipeline#instrument'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:173:in 'HTMLPipeline#call'
+    test/markup_test.rb:60:in 'block (2 levels) in <class:MarkupTest>'
+
+1 runs, 0 assertions, 0 failures, 1 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 43 RDoc files under /tmp/commitkin-gem-20261213-1-bpwgk0/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-bpwgk0/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=9e0d4d4be9a08dddd4d977c8c7f76880a6b78d6d6dbb1326b7698a6608cc733c
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+rake aborted!
+Command failed with status (1): [ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v]
+/usr/local/bundle/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+/usr/local/bin/bundle:25:in 'Kernel#load'
+/usr/local/bin/bundle:25:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+Exit 1
+RDoc candidate, renderer patch none, expected exit 1
+69b699e0f0c1f57ae4f862af590232b5a42510911222f32acb4a229edf11269e  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 18705
+
+# Running:
+
+MarkupTest#test_rdoc = 0.12 s = E
+
+Finished in 0.124116s, 8.0570 runs/s, 0.0000 assertions/s.
+
+  1) Error:
+MarkupTest#test_rdoc:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46:in 'initialize'
+    lib/github/markup/rdoc.rb:14:in 'Class#new'
+    lib/github/markup/rdoc.rb:14:in 'GitHub::Markup::RDoc#render'
+    lib/github/markup.rb:44:in 'GitHub::Markup#render'
+    test/markup_test.rb:42:in 'MarkupTest::MarkupFilter#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:174:in 'block in HTMLPipeline#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:251:in 'HTMLPipeline#instrument'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:173:in 'HTMLPipeline#call'
+    test/markup_test.rb:60:in 'block (2 levels) in <class:MarkupTest>'
+
+1 runs, 0 assertions, 0 failures, 1 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 43 RDoc files under /tmp/commitkin-gem-20261213-1-e0zr1i/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-e0zr1i/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=9e0d4d4be9a08dddd4d977c8c7f76880a6b78d6d6dbb1326b7698a6608cc733c
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+rake aborted!
+Command failed with status (1): [ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v]
+/usr/local/bundle/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+/usr/local/bin/bundle:25:in 'Kernel#load'
+/usr/local/bin/bundle:25:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+Exit 1
+RDoc candidate, renderer patch zero, expected exit 0
+9dd05c6790bcf68c73a93403b815e7831507710ea7d8937043e7739ca95a7c9c  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 38072
+
+# Running:
+
+MarkupTest#test_rdoc = 0.04 s = .
+
+Finished in 0.051008s, 19.6046 runs/s, 39.2093 assertions/s.
+
+1 runs, 2 assertions, 0 failures, 0 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 25 RDoc files under /tmp/commitkin-gem-20261213-1-l3fzpj/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-l3fzpj/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=9e0d4d4be9a08dddd4d977c8c7f76880a6b78d6d6dbb1326b7698a6608cc733c
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+Exit 0
+RDoc candidate, renderer patch merged, expected exit 1
+510e4a708e5fe98c1c57096bd0b928ae97e34fe51aa68932a4de2626bf14dbe0  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"57f568085f41fb327ddf7bc9edf6e54e28d875fc22e366bec0093797529ce006"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 16338
+
+# Running:
+
+MarkupTest#test_rdoc = 0.12 s = E
+
+Finished in 0.124514s, 8.0312 runs/s, 0.0000 assertions/s.
+
+  1) Error:
+MarkupTest#test_rdoc:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46:in 'initialize'
+    lib/github/markup/rdoc.rb:17:in 'Class#new'
+    lib/github/markup/rdoc.rb:17:in 'GitHub::Markup::RDoc#render'
+    lib/github/markup.rb:44:in 'GitHub::Markup#render'
+    test/markup_test.rb:42:in 'MarkupTest::MarkupFilter#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:174:in 'block in HTMLPipeline#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:251:in 'HTMLPipeline#instrument'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:173:in 'HTMLPipeline#call'
+    test/markup_test.rb:60:in 'block (2 levels) in <class:MarkupTest>'
+
+1 runs, 0 assertions, 0 failures, 1 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 43 RDoc files under /tmp/commitkin-gem-20261213-1-2f3n3v/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-2f3n3v/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=9e0d4d4be9a08dddd4d977c8c7f76880a6b78d6d6dbb1326b7698a6608cc733c
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+rake aborted!
+Command failed with status (1): [ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v]
+/usr/local/bundle/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+/usr/local/bin/bundle:25:in 'Kernel#load'
+/usr/local/bin/bundle:25:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+Exit 1
+RDoc 7.2.0, renderer patch none, expected exit 0
+69b699e0f0c1f57ae4f862af590232b5a42510911222f32acb4a229edf11269e  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"8650f76cd4009c3b54955eb5d7e3a075c60a57276766ebf36f9085e8c9f23192","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"8650f76cd4009c3b54955eb5d7e3a075c60a57276766ebf36f9085e8c9f23192"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 44363
+
+# Running:
+
+MarkupTest#test_rdoc = 0.16 s = .
+
+Finished in 0.165524s, 6.0414 runs/s, 12.0829 assertions/s.
+
+1 runs, 2 assertions, 0 failures, 0 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 53 RDoc files under /tmp/commitkin-gem-20261213-1-rmjtwt/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-rmjtwt/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=fa9308c888e81600ee704c7cf7c06023fba7c06b979cb5f7638a3fa6c58d0fed
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+Exit 0
+RDoc 8.0.0, renderer patch none, expected exit 1
+69b699e0f0c1f57ae4f862af590232b5a42510911222f32acb4a229edf11269e  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-8.0.0
+1 gem installed
+Resolving dependencies...
+Using rdoc 8.0.0 (was 7.2.0) from source at `/tmp/commitkin-gem-20261213-1-bsi8u6/gems/rdoc-8.0.0` and installing its executables
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"03bf8c08a9639658855a0cfd77c0abca8325c227693f7f33f82957811348c469","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"03bf8c08a9639658855a0cfd77c0abca8325c227693f7f33f82957811348c469"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 63775
+
+# Running:
+
+MarkupTest#test_rdoc = 0.09 s = E
+
+Finished in 0.098838s, 10.1176 runs/s, 0.0000 assertions/s.
+
+  1) Error:
+MarkupTest#test_rdoc:
+ArgumentError: wrong number of arguments (given 1, expected 0)
+    rdoc-8.0.0/lib/rdoc/markup/to_html.rb:127:in 'initialize'
+    lib/github/markup/rdoc.rb:14:in 'Class#new'
+    lib/github/markup/rdoc.rb:14:in 'GitHub::Markup::RDoc#render'
+    lib/github/markup.rb:44:in 'GitHub::Markup#render'
+    test/markup_test.rb:42:in 'MarkupTest::MarkupFilter#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:174:in 'block in HTMLPipeline#call'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:251:in 'HTMLPipeline#instrument'
+    /usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline.rb:173:in 'HTMLPipeline#call'
+    test/markup_test.rb:60:in 'block (2 levels) in <class:MarkupTest>'
+
+1 runs, 0 assertions, 0 failures, 1 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-8.0.0, default=false, 47 RDoc files under /tmp/commitkin-gem-20261213-1-bsi8u6/gems/rdoc-8.0.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-bsi8u6/gems/rdoc-8.0.0/lib/rdoc/markup/to_html.rb:127 sha256=73fa002fbfed8280e4c2d4790638126f7a0282ecd98655bdba5b9099aaaeb745
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-8.0.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+rake aborted!
+Command failed with status (1): [ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v]
+/usr/local/bundle/gems/rake-13.4.2/exe/rake:27:in '<top (required)>'
+/usr/local/bin/bundle:25:in 'Kernel#load'
+/usr/local/bin/bundle:25:in '<main>'
+Tasks: TOP => test
+(See full trace by running task with --trace)
+Exit 1
+RDoc 7.2.0, renderer patch merged, expected exit 0
+510e4a708e5fe98c1c57096bd0b928ae97e34fe51aa68932a4de2626bf14dbe0  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-7.2.0
+1 gem installed
+Resolving dependencies...
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"8650f76cd4009c3b54955eb5d7e3a075c60a57276766ebf36f9085e8c9f23192","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"8650f76cd4009c3b54955eb5d7e3a075c60a57276766ebf36f9085e8c9f23192"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 48123
+
+# Running:
+
+MarkupTest#test_rdoc = 0.17 s = .
+
+Finished in 0.172601s, 5.7937 runs/s, 11.5874 assertions/s.
+
+1 runs, 2 assertions, 0 failures, 0 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-7.2.0, default=false, 53 RDoc files under /tmp/commitkin-gem-20261213-1-56f5a8/gems/rdoc-7.2.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-56f5a8/gems/rdoc-7.2.0/lib/rdoc/markup/to_html.rb:46 sha256=fa9308c888e81600ee704c7cf7c06023fba7c06b979cb5f7638a3fa6c58d0fed
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-7.2.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+Exit 0
+RDoc 8.0.0, renderer patch merged, expected exit 0
+510e4a708e5fe98c1c57096bd0b928ae97e34fe51aa68932a4de2626bf14dbe0  lib/github/markup/rdoc.rb
+13d04663e8129fb368df0325fd73b3d2eda3e0310ae73b14bd929af05878d862  test/markup_test.rb
+080c645759c97fb84551cfd054754a40f280042039ece618c793d8cc38554dab  test/markups/README.rdoc
+e5d63ca735725d3464f99c154ec90fffd825a625a6256b198256ff2e64272381  test/markups/README.rdoc.html
+Successfully installed rdoc-8.0.0
+1 gem installed
+Resolving dependencies...
+Using rdoc 8.0.0 (was 7.2.0) from source at `/tmp/commitkin-gem-20261213-1-y9va4o/gems/rdoc-8.0.0` and installing its executables
+Bundle complete! 8 Gemfile dependencies, 20 gems now installed.
+Use `bundle info [gemname]` to see where a bundled gem is installed.
+1 installed gem you directly depend on is looking for funding.
+  Run `bundle fund` for details
+COMMITKIN_BUNDLE {"installed":"03bf8c08a9639658855a0cfd77c0abca8325c227693f7f33f82957811348c469","dependencies":"dec81899816d17acd9e433276eade80d1a4080e65e021eba707fa9168feee2af","artifact":"03bf8c08a9639658855a0cfd77c0abca8325c227693f7f33f82957811348c469"}
+COMMITKIN_TEST_START
+/usr/local/bin/ruby -w -I"lib:lib:test" /usr/local/bundle/gems/rake-13.4.2/lib/rake/rake_test_loader.rb "test/markup_test.rb" --name=test_rdoc -v
+/usr/local/bundle/gems/html-pipeline-3.2.4/lib/html_pipeline/node_filter.rb:22: warning: assigned but unused variable - result
+Run options: --name=test_rdoc -v --seed 11628
+
+# Running:
+
+MarkupTest#test_rdoc = 0.04 s = .
+
+Finished in 0.049668s, 20.1335 runs/s, 40.2671 assertions/s.
+
+1 runs, 2 assertions, 0 failures, 0 errors, 0 skips
+ruby 3.4.8 (2025-12-17 revision 995b59f666) +PRISM [x86_64-linux]
+Bundler 2.6.9, rdoc-8.0.0, default=false, 25 RDoc files under /tmp/commitkin-gem-20261213-1-y9va4o/gems/rdoc-8.0.0
+ToHtml#initialize /tmp/commitkin-gem-20261213-1-y9va4o/gems/rdoc-8.0.0/lib/rdoc/markup/to_html.rb:127 sha256=73fa002fbfed8280e4c2d4790638126f7a0282ecd98655bdba5b9099aaaeb745
+Bundle: bundler-2.6.9 date-3.5.1 drb-2.2.3 erb-6.0.4 html-pipeline-3.2.4 logger-1.7.0 minitest-6.0.6 nokogiri-1.19.3-x86_64-linux-gnu nokogiri-diff-0.3.0 prism-1.9.0 psych-5.3.1 racc-1.8.1 rake-13.4.2 rbs-4.0.0 rdoc-8.0.0 selma-0.5.0-x86_64-linux stringio-3.2.0 tdiff-0.4.0 tsort-0.2.0 zeitwerk-2.8.2
+Exit 0
